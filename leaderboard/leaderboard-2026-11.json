@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:52:46.018Z",
+  "generated_at": "2026-12-01T16:53:41.585Z",
   "period": "monthly",
-  "window_start": "2026-11-01T00:00:00.000Z",
-  "window_end": "2026-11-30T08:52:46.018Z",
   "month_label": "November 2026",
   "month_key": "2026-11",
   "total_contributors": 10,
@@ -21,22 +19,22 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 3.43,
       "projectsWorkingOn": 2,
-      "newProjectsThisMonth": 1,
       "projects": [
         "d-cron",
         "Mindfire Foss Website"
       ],
+      "newProjectsThisMonth": 1,
       "prs_by_complexity": {
         "small": 0,
         "medium": 2,
         "large": 5
       },
-      "total_score": 127,
-      "code_score": 104,
+      "total_score": 130,
+      "code_score": 107,
       "community_score": 10,
       "quality_score": 13,
       "score_breakdown": {
-        "pr_score": 56,
+        "pr_score": 59,
         "commits_score": 48,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
@@ -55,7 +53,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 5
+      "lastActiveDays": 6
     },
     {
       "rank": 2,
@@ -71,21 +69,21 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 3,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Agentic Headless CMS"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 1,
         "medium": 1,
         "large": 2
       },
-      "total_score": 84,
-      "code_score": 53,
+      "total_score": 85,
+      "code_score": 54,
       "community_score": 20,
       "quality_score": 11,
       "score_breakdown": {
-        "pr_score": 29,
+        "pr_score": 30,
         "commits_score": 24,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
@@ -120,10 +118,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 0.67,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Agentic Headless CMS"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 2,
         "medium": 0,
@@ -153,7 +151,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 4
+      "lastActiveDays": 5
     },
     {
       "rank": 4,
@@ -169,21 +167,21 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 3.5,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Agentic Headless CMS"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 1,
         "large": 1
       },
-      "total_score": 33,
-      "code_score": 29,
+      "total_score": 34,
+      "code_score": 30,
       "community_score": 0,
       "quality_score": 4,
       "score_breakdown": {
-        "pr_score": 15,
+        "pr_score": 16,
         "commits_score": 14,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
@@ -202,7 +200,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 3
+      "lastActiveDays": 4
     },
     {
       "rank": 5,
@@ -218,10 +216,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 3,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Mindfire Foss Website"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -251,7 +249,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 5
+      "lastActiveDays": 6
     },
     {
       "rank": 6,
@@ -267,10 +265,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 1,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Mindfire Foss Website"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -300,7 +298,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 14
+      "lastActiveDays": 15
     },
     {
       "rank": 7,
@@ -316,10 +314,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 0,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 1,
       "projects": [
         "ADAC (Architecture Diagram as Code)"
       ],
+      "newProjectsThisMonth": 1,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -349,7 +347,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 3
+      "lastActiveDays": 0
     },
     {
       "rank": 8,
@@ -365,10 +363,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 0,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "ADAC (Architecture Diagram as Code)"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -398,7 +396,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 6
+      "lastActiveDays": 7
     },
     {
       "rank": 9,
@@ -414,10 +412,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 0,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Agentic Headless CMS"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -463,10 +461,10 @@
       "totalIssueComments": 0,
       "avgCommitsPerPR": 0,
       "projectsWorkingOn": 1,
-      "newProjectsThisMonth": 0,
       "projects": [
         "Mindfire Foss Website"
       ],
+      "newProjectsThisMonth": 0,
       "prs_by_complexity": {
         "small": 0,
         "medium": 0,
@@ -496,7 +494,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 24
+      "lastActiveDays": 25
     }
   ]
 }
