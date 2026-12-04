@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T22:38:20.153Z",
+  "generated_at": "2026-12-04T02:12:35.610Z",
   "period": "monthly",
   "month_label": "August 2026",
   "month_key": "2026-08",
-  "total_contributors": 17,
+  "total_contributors": 20,
   "leaderboard": [
     {
       "rank": 1,
@@ -53,7 +53,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 0
+      "lastActiveDays": 1
     },
     {
       "rank": 2,
@@ -103,7 +103,7 @@
         "issue_comments": 22,
         "issue_comments_total": 22
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 9
     },
     {
       "rank": 3,
@@ -153,7 +153,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 28
+      "lastActiveDays": 30
     },
     {
       "rank": 4,
@@ -256,7 +256,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 9
     },
     {
       "rank": 6,
@@ -305,7 +305,7 @@
         "issue_comments": 7,
         "issue_comments_total": 7
       },
-      "lastActiveDays": 0
+      "lastActiveDays": 1
     },
     {
       "rank": 7,
@@ -503,7 +503,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 16
+      "lastActiveDays": 18
     },
     {
       "rank": 11,
@@ -556,6 +556,55 @@
     },
     {
       "rank": 12,
+      "username": "Bhupesh-MS",
+      "id": 120394376,
+      "avatar_url": "https://avatars.githubusercontent.com/u/120394376?v=4",
+      "html_url": "https://github.com/Bhupesh-MS",
+      "totalCommits": 8,
+      "totalPRs": 1,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 8,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 0,
+        "large": 1
+      },
+      "total_score": 27,
+      "code_score": 25,
+      "community_score": 0,
+      "quality_score": 2,
+      "score_breakdown": {
+        "pr_score": 9,
+        "commits_score": 16,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 2,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 13,
       "username": "ParasMindfireOfficial",
       "id": 344743046,
       "avatar_url": "https://avatars.githubusercontent.com/u/344743046?v=4",
@@ -602,10 +651,10 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 26
+      "lastActiveDays": 28
     },
     {
-      "rank": 13,
+      "rank": 14,
       "username": "lakinmindfire",
       "id": 80667930,
       "avatar_url": "https://avatars.githubusercontent.com/u/80667930?v=4",
@@ -654,7 +703,7 @@
       "lastActiveDays": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "username": "asishmindfire",
       "id": 118360815,
       "avatar_url": "https://avatars.githubusercontent.com/u/118360815?v=4",
@@ -703,7 +752,56 @@
       "lastActiveDays": null
     },
     {
-      "rank": 15,
+      "rank": 16,
+      "username": "GopalPatidar36",
+      "id": 172267144,
+      "avatar_url": "https://avatars.githubusercontent.com/u/172267144?v=4",
+      "html_url": "https://github.com/GopalPatidar36",
+      "totalCommits": 6,
+      "totalPRs": 0,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 0,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 0,
+        "large": 0
+      },
+      "total_score": 12,
+      "code_score": 12,
+      "community_score": 0,
+      "quality_score": 0,
+      "score_breakdown": {
+        "pr_score": 0,
+        "commits_score": 12,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 0,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 17,
       "username": "soumya0809mindfiresolutions",
       "id": 220684530,
       "avatar_url": "https://avatars.githubusercontent.com/u/220684530?v=4",
@@ -752,12 +850,61 @@
       "lastActiveDays": null
     },
     {
-      "rank": 16,
+      "rank": 18,
+      "username": "GopalPatidar1",
+      "id": 188957293,
+      "avatar_url": "https://avatars.githubusercontent.com/u/188957293?v=4",
+      "html_url": "https://github.com/GopalPatidar1",
+      "totalCommits": 0,
+      "totalPRs": 1,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 0,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "ADAC (Architecture Diagram as Code)"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 1,
+        "large": 0
+      },
+      "total_score": 9,
+      "code_score": 7,
+      "community_score": 0,
+      "quality_score": 2,
+      "score_breakdown": {
+        "pr_score": 7,
+        "commits_score": 0,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 2,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 19,
       "username": "uzerjamal-mfsi",
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "totalCommits": 0,
+      "totalCommits": 2,
       "totalPRs": 0,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
@@ -774,13 +921,13 @@
         "medium": 0,
         "large": 0
       },
-      "total_score": 4,
-      "code_score": 0,
+      "total_score": 8,
+      "code_score": 4,
       "community_score": 4,
       "quality_score": 0,
       "score_breakdown": {
         "pr_score": 0,
-        "commits_score": 0,
+        "commits_score": 4,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
         "issues_opened_score": 4,
@@ -801,7 +948,7 @@
       "lastActiveDays": 1
     },
     {
-      "rank": 17,
+      "rank": 20,
       "username": "vcs-anandkr",
       "id": 215844540,
       "avatar_url": "https://avatars.githubusercontent.com/u/215844540?v=4",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:38:20.135Z",
+  "generated_at": "2026-12-04T02:12:35.590Z",
   "period": "monthly",
   "month_label": "May 2026",
   "month_key": "2026-05",
@@ -52,7 +52,7 @@
         "issue_comments": 1,
         "issue_comments_total": 1
       },
-      "lastActiveDays": 28
+      "lastActiveDays": 30
     },
     {
       "rank": 2,
@@ -202,7 +202,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 0
+      "lastActiveDays": 1
     },
     {
       "rank": 5,
@@ -253,7 +253,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 9
     },
     {
       "rank": 6,
@@ -409,7 +409,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/235709046?v=4",
       "html_url": "https://github.com/yogeshsmindfire",
       "totalCommits": 0,
-      "totalPRs": 8,
+      "totalPRs": 9,
       "totalPRReviewsGiven": 4,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 0,
@@ -424,14 +424,14 @@
       "prs_by_complexity": {
         "small": 0,
         "medium": 2,
-        "large": 6
+        "large": 7
       },
-      "total_score": 88,
-      "code_score": 80,
+      "total_score": 100,
+      "code_score": 89,
       "community_score": 0,
-      "quality_score": 8,
+      "quality_score": 11,
       "score_breakdown": {
-        "pr_score": 68,
+        "pr_score": 77,
         "commits_score": 0,
         "pr_reviews_score": 12,
         "code_comments_score": 0,
@@ -439,9 +439,9 @@
         "issue_comments_score": 0,
         "projects_score": 0,
         "tests_score": 0,
-        "docs_score": 0,
+        "docs_score": 1,
         "mentor_score": 0,
-        "zero_revisions_score": 8,
+        "zero_revisions_score": 10,
         "impact_bonus_score": 0
       },
       "capped_counts": {
@@ -500,7 +500,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 16
+      "lastActiveDays": 18
     },
     {
       "rank": 11,
@@ -558,13 +558,13 @@
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "totalCommits": 18,
+      "totalCommits": 19,
       "totalPRs": 1,
       "totalPRReviewsGiven": 4,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 0,
       "totalIssueComments": 0,
-      "avgCommitsPerPR": 18,
+      "avgCommitsPerPR": 19,
       "projectsWorkingOn": 1,
       "projects": [
         "ADAC (Architecture Diagram as Code)"
@@ -575,13 +575,13 @@
         "medium": 1,
         "large": 0
       },
-      "total_score": 57,
-      "code_score": 55,
+      "total_score": 59,
+      "code_score": 57,
       "community_score": 0,
       "quality_score": 2,
       "score_breakdown": {
         "pr_score": 7,
-        "commits_score": 36,
+        "commits_score": 38,
         "pr_reviews_score": 12,
         "code_comments_score": 0,
         "issues_opened_score": 0,
@@ -607,7 +607,7 @@
       "id": 35485702,
       "avatar_url": "https://avatars.githubusercontent.com/u/35485702?v=4",
       "html_url": "https://github.com/101yogeshsharma",
-      "totalCommits": 21,
+      "totalCommits": 23,
       "totalPRs": 0,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
@@ -625,13 +625,13 @@
         "medium": 0,
         "large": 0
       },
-      "total_score": 52,
-      "code_score": 42,
+      "total_score": 56,
+      "code_score": 46,
       "community_score": 10,
       "quality_score": 0,
       "score_breakdown": {
         "pr_score": 0,
-        "commits_score": 42,
+        "commits_score": 46,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
         "issues_opened_score": 0,
@@ -657,13 +657,13 @@
       "id": 78857337,
       "avatar_url": "https://avatars.githubusercontent.com/u/78857337?v=4",
       "html_url": "https://github.com/Prarthanaxdev",
-      "totalCommits": 11,
+      "totalCommits": 16,
       "totalPRs": 1,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 0,
       "totalIssueComments": 0,
-      "avgCommitsPerPR": 11,
+      "avgCommitsPerPR": 16,
       "projectsWorkingOn": 1,
       "projects": [
         "ADAC (Architecture Diagram as Code)"
@@ -674,13 +674,13 @@
         "medium": 0,
         "large": 1
       },
-      "total_score": 33,
-      "code_score": 31,
+      "total_score": 43,
+      "code_score": 41,
       "community_score": 0,
       "quality_score": 2,
       "score_breakdown": {
         "pr_score": 9,
-        "commits_score": 22,
+        "commits_score": 32,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
         "issues_opened_score": 0,
