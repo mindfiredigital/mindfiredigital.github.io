@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:24:38.761Z",
+  "generated_at": "2026-12-07T08:54:03.573Z",
   "period": "monthly",
   "month_label": "April 2026",
   "month_key": "2026-04",
@@ -107,7 +107,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 11
+      "lastActiveDays": 12
     },
     {
       "rank": 3,
@@ -165,12 +165,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/193932396?v=4",
       "html_url": "https://github.com/ParasMindfire",
       "totalCommits": 135,
-      "totalPRs": 10,
+      "totalPRs": 9,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 11,
       "totalIssueComments": 0,
-      "avgCommitsPerPR": 13.5,
+      "avgCommitsPerPR": 15,
       "projectsWorkingOn": 2,
       "projects": [
         "Page Builder",
@@ -180,14 +180,14 @@
       "prs_by_complexity": {
         "small": 3,
         "medium": 1,
-        "large": 6
+        "large": 5
       },
-      "total_score": 372,
-      "code_score": 346,
+      "total_score": 361,
+      "code_score": 337,
       "community_score": 20,
-      "quality_score": 6,
+      "quality_score": 4,
       "score_breakdown": {
-        "pr_score": 76,
+        "pr_score": 67,
         "commits_score": 270,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
@@ -197,7 +197,7 @@
         "tests_score": 0,
         "docs_score": 0,
         "mentor_score": 0,
-        "zero_revisions_score": 6,
+        "zero_revisions_score": 4,
         "impact_bonus_score": 0
       },
       "capped_counts": {
@@ -206,7 +206,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 20
+      "lastActiveDays": 21
     },
     {
       "rank": 5,
@@ -451,7 +451,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 2
+      "lastActiveDays": 0
     },
     {
       "rank": 10,
@@ -1242,7 +1242,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 2
+      "lastActiveDays": 3
     },
     {
       "rank": 26,
