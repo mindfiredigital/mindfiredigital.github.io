@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:35:24.209Z",
+  "generated_at": "2026-12-11T15:10:27.002Z",
   "period": "monthly",
   "month_label": "November 2026",
   "month_key": "2026-11",
@@ -7,6 +7,104 @@
   "leaderboard": [
     {
       "rank": 1,
+      "username": "sobhan-s",
+      "id": 253181559,
+      "avatar_url": "https://avatars.githubusercontent.com/u/253181559?v=4",
+      "html_url": "https://github.com/sobhan-s",
+      "totalCommits": 205,
+      "totalPRs": 25,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 15,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 8.2,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "Agentic Headless CMS"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 3,
+        "medium": 1,
+        "large": 21
+      },
+      "total_score": 698,
+      "code_score": 621,
+      "community_score": 20,
+      "quality_score": 57,
+      "score_breakdown": {
+        "pr_score": 211,
+        "commits_score": 410,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 20,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 2,
+        "docs_score": 5,
+        "mentor_score": 0,
+        "zero_revisions_score": 50,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 10,
+        "issues_total": 15,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": 2
+    },
+    {
+      "rank": 2,
+      "username": "Rituparna158",
+      "id": 253198538,
+      "avatar_url": "https://avatars.githubusercontent.com/u/253198538?v=4",
+      "html_url": "https://github.com/Rituparna158",
+      "totalCommits": 139,
+      "totalPRs": 36,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 37,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 3.86,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "Agentic Headless CMS"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 4,
+        "medium": 8,
+        "large": 24
+      },
+      "total_score": 671,
+      "code_score": 570,
+      "community_score": 20,
+      "quality_score": 81,
+      "score_breakdown": {
+        "pr_score": 292,
+        "commits_score": 278,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 20,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 9,
+        "mentor_score": 0,
+        "zero_revisions_score": 72,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 10,
+        "issues_total": 37,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": null
+    },
+    {
+      "rank": 3,
       "username": "bighneswar-mindfire",
       "id": 248417800,
       "avatar_url": "https://avatars.githubusercontent.com/u/248417800?v=4",
@@ -52,10 +150,59 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 7
+      "lastActiveDays": 8
     },
     {
-      "rank": 2,
+      "rank": 4,
+      "username": "jitender-joshi-mindfire",
+      "id": 292895195,
+      "avatar_url": "https://avatars.githubusercontent.com/u/292895195?v=4",
+      "html_url": "https://github.com/jitender-joshi-mindfire",
+      "totalCommits": 61,
+      "totalPRs": 2,
+      "totalPRReviewsGiven": 0,
+      "totalCodeReviewComments": 0,
+      "totalIssuesOpened": 0,
+      "totalIssueComments": 0,
+      "avgCommitsPerPR": 30.5,
+      "projectsWorkingOn": 1,
+      "projects": [
+        "Agentic Headless CMS"
+      ],
+      "newProjectsThisMonth": 0,
+      "prs_by_complexity": {
+        "small": 0,
+        "medium": 1,
+        "large": 1
+      },
+      "total_score": 142,
+      "code_score": 138,
+      "community_score": 0,
+      "quality_score": 4,
+      "score_breakdown": {
+        "pr_score": 16,
+        "commits_score": 122,
+        "pr_reviews_score": 0,
+        "code_comments_score": 0,
+        "issues_opened_score": 0,
+        "issue_comments_score": 0,
+        "projects_score": 0,
+        "tests_score": 0,
+        "docs_score": 0,
+        "mentor_score": 0,
+        "zero_revisions_score": 4,
+        "impact_bonus_score": 0
+      },
+      "capped_counts": {
+        "issues_opened": 0,
+        "issues_total": 0,
+        "issue_comments": 0,
+        "issue_comments_total": 0
+      },
+      "lastActiveDays": 0
+    },
+    {
+      "rank": 5,
       "username": "anujmindfire",
       "id": 182347241,
       "avatar_url": "https://avatars.githubusercontent.com/u/182347241?v=4",
@@ -102,154 +249,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 15
-    },
-    {
-      "rank": 3,
-      "username": "Rituparna158",
-      "id": 253198538,
-      "avatar_url": "https://avatars.githubusercontent.com/u/253198538?v=4",
-      "html_url": "https://github.com/Rituparna158",
-      "totalCommits": 12,
-      "totalPRs": 4,
-      "totalPRReviewsGiven": 0,
-      "totalCodeReviewComments": 0,
-      "totalIssuesOpened": 37,
-      "totalIssueComments": 0,
-      "avgCommitsPerPR": 3,
-      "projectsWorkingOn": 1,
-      "projects": [
-        "Agentic Headless CMS"
-      ],
-      "newProjectsThisMonth": 0,
-      "prs_by_complexity": {
-        "small": 1,
-        "medium": 1,
-        "large": 2
-      },
-      "total_score": 85,
-      "code_score": 54,
-      "community_score": 20,
-      "quality_score": 11,
-      "score_breakdown": {
-        "pr_score": 30,
-        "commits_score": 24,
-        "pr_reviews_score": 0,
-        "code_comments_score": 0,
-        "issues_opened_score": 20,
-        "issue_comments_score": 0,
-        "projects_score": 0,
-        "tests_score": 0,
-        "docs_score": 3,
-        "mentor_score": 0,
-        "zero_revisions_score": 8,
-        "impact_bonus_score": 0
-      },
-      "capped_counts": {
-        "issues_opened": 10,
-        "issues_total": 37,
-        "issue_comments": 0,
-        "issue_comments_total": 0
-      },
-      "lastActiveDays": null
-    },
-    {
-      "rank": 4,
-      "username": "sobhan-s",
-      "id": 253181559,
-      "avatar_url": "https://avatars.githubusercontent.com/u/253181559?v=4",
-      "html_url": "https://github.com/sobhan-s",
-      "totalCommits": 2,
-      "totalPRs": 3,
-      "totalPRReviewsGiven": 0,
-      "totalCodeReviewComments": 0,
-      "totalIssuesOpened": 15,
-      "totalIssueComments": 0,
-      "avgCommitsPerPR": 0.67,
-      "projectsWorkingOn": 1,
-      "projects": [
-        "Agentic Headless CMS"
-      ],
-      "newProjectsThisMonth": 0,
-      "prs_by_complexity": {
-        "small": 2,
-        "medium": 0,
-        "large": 1
-      },
-      "total_score": 51,
-      "code_score": 23,
-      "community_score": 20,
-      "quality_score": 8,
-      "score_breakdown": {
-        "pr_score": 19,
-        "commits_score": 4,
-        "pr_reviews_score": 0,
-        "code_comments_score": 0,
-        "issues_opened_score": 20,
-        "issue_comments_score": 0,
-        "projects_score": 0,
-        "tests_score": 0,
-        "docs_score": 2,
-        "mentor_score": 0,
-        "zero_revisions_score": 6,
-        "impact_bonus_score": 0
-      },
-      "capped_counts": {
-        "issues_opened": 10,
-        "issues_total": 15,
-        "issue_comments": 0,
-        "issue_comments_total": 0
-      },
-      "lastActiveDays": 1
-    },
-    {
-      "rank": 5,
-      "username": "jitender-joshi-mindfire",
-      "id": 292895195,
-      "avatar_url": "https://avatars.githubusercontent.com/u/292895195?v=4",
-      "html_url": "https://github.com/jitender-joshi-mindfire",
-      "totalCommits": 7,
-      "totalPRs": 2,
-      "totalPRReviewsGiven": 0,
-      "totalCodeReviewComments": 0,
-      "totalIssuesOpened": 0,
-      "totalIssueComments": 0,
-      "avgCommitsPerPR": 3.5,
-      "projectsWorkingOn": 1,
-      "projects": [
-        "Agentic Headless CMS"
-      ],
-      "newProjectsThisMonth": 0,
-      "prs_by_complexity": {
-        "small": 0,
-        "medium": 1,
-        "large": 1
-      },
-      "total_score": 34,
-      "code_score": 30,
-      "community_score": 0,
-      "quality_score": 4,
-      "score_breakdown": {
-        "pr_score": 16,
-        "commits_score": 14,
-        "pr_reviews_score": 0,
-        "code_comments_score": 0,
-        "issues_opened_score": 0,
-        "issue_comments_score": 0,
-        "projects_score": 0,
-        "tests_score": 0,
-        "docs_score": 0,
-        "mentor_score": 0,
-        "zero_revisions_score": 4,
-        "impact_bonus_score": 0
-      },
-      "capped_counts": {
-        "issues_opened": 0,
-        "issues_total": 0,
-        "issue_comments": 0,
-        "issue_comments_total": 0
-      },
-      "lastActiveDays": 7
+      "lastActiveDays": 16
     },
     {
       "rank": 6,
@@ -298,7 +298,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 15
+      "lastActiveDays": 16
     },
     {
       "rank": 7,
@@ -347,7 +347,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 6
+      "lastActiveDays": 7
     },
     {
       "rank": 8,
@@ -396,7 +396,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 24
+      "lastActiveDays": 25
     },
     {
       "rank": 9,
@@ -445,7 +445,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": null
+      "lastActiveDays": 0
     },
     {
       "rank": 10,
