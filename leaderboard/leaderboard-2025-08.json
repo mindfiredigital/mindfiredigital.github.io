@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:25:12.538Z",
+  "generated_at": "2026-12-17T06:05:13.912Z",
   "period": "monthly",
   "month_label": "August 2025",
   "month_key": "2025-08",
@@ -12,28 +12,28 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/155735643?v=4",
       "html_url": "https://github.com/deepakyadav-01",
       "totalCommits": 94,
-      "totalPRs": 38,
+      "totalPRs": 39,
       "totalPRReviewsGiven": 0,
       "totalCodeReviewComments": 0,
       "totalIssuesOpened": 4,
       "totalIssueComments": 0,
-      "avgCommitsPerPR": 2.47,
+      "avgCommitsPerPR": 2.41,
       "projectsWorkingOn": 1,
       "projects": [
         "Ignix UI"
       ],
       "newProjectsThisMonth": 0,
       "prs_by_complexity": {
-        "small": 18,
+        "small": 19,
         "medium": 10,
         "large": 10
       },
-      "total_score": 523,
-      "code_score": 438,
+      "total_score": 531,
+      "code_score": 443,
       "community_score": 8,
-      "quality_score": 77,
+      "quality_score": 80,
       "score_breakdown": {
-        "pr_score": 250,
+        "pr_score": 255,
         "commits_score": 188,
         "pr_reviews_score": 0,
         "code_comments_score": 0,
@@ -41,9 +41,9 @@
         "issue_comments_score": 0,
         "projects_score": 0,
         "tests_score": 0,
-        "docs_score": 1,
+        "docs_score": 2,
         "mentor_score": 0,
-        "zero_revisions_score": 76,
+        "zero_revisions_score": 78,
         "impact_bonus_score": 0
       },
       "capped_counts": {
@@ -152,7 +152,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 21
+      "lastActiveDays": 22
     },
     {
       "rank": 4,
@@ -546,7 +546,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 1
+      "lastActiveDays": 2
     },
     {
       "rank": 12,
