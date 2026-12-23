@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:56:01.098Z",
+  "generated_at": "2026-12-23T06:12:53.758Z",
   "scoring_weights": {
     "COMMIT": 2,
     "PR_REVIEW_GIVEN": 3,
@@ -21,7 +21,7 @@
       "id": 155735575,
       "avatar_url": "https://avatars.githubusercontent.com/u/155735575?v=4",
       "html_url": "https://github.com/anandmindfire",
-      "lastActiveDays": 27,
+      "lastActiveDays": 28,
       "commits": [
         "2024-08-21T09:32:02Z",
         "2024-08-21T06:22:58Z",
@@ -4073,7 +4073,7 @@
       "id": 253181559,
       "avatar_url": "https://avatars.githubusercontent.com/u/253181559?v=4",
       "html_url": "https://github.com/sobhan-s",
-      "lastActiveDays": 6,
+      "lastActiveDays": 1,
       "commits": [
         "2026-05-25T13:03:36Z",
         "2026-05-22T15:11:16Z",
@@ -5386,7 +5386,7 @@
       "id": 253198538,
       "avatar_url": "https://avatars.githubusercontent.com/u/253198538?v=4",
       "html_url": "https://github.com/Rituparna158",
-      "lastActiveDays": 8,
+      "lastActiveDays": 9,
       "commits": [
         "2026-09-15T10:12:32Z",
         "2026-09-15T09:26:37Z",
@@ -14626,7 +14626,7 @@
       "id": 182347241,
       "avatar_url": "https://avatars.githubusercontent.com/u/182347241?v=4",
       "html_url": "https://github.com/anujmindfire",
-      "lastActiveDays": 27,
+      "lastActiveDays": 1,
       "commits": [
         "2026-08-14T11:26:01Z",
         "2026-08-14T11:06:39Z",
@@ -16533,7 +16533,7 @@
       "id": 80667930,
       "avatar_url": "https://avatars.githubusercontent.com/u/80667930?v=4",
       "html_url": "https://github.com/lakinmindfire",
-      "lastActiveDays": 7,
+      "lastActiveDays": 8,
       "commits": [
         "2024-01-25T08:25:05Z",
         "2023-10-19T17:51:38Z",
@@ -23413,11 +23413,56 @@
         }
       ]
     },
+    "narayan-mindfire": {
+      "id": 194910262,
+      "avatar_url": "https://avatars.githubusercontent.com/u/194910262?v=4",
+      "html_url": "https://github.com/narayan-mindfire",
+      "lastActiveDays": null,
+      "commits": [
+        "2025-09-01T06:29:02Z",
+        "2025-09-01T05:58:25Z",
+        "2025-08-29T07:33:01Z",
+        "2025-08-29T07:29:31Z",
+        "2025-08-28T05:30:24Z"
+      ],
+      "prs": [
+        {
+          "d": "2025-09-01T11:31:22Z",
+          "pts": 9,
+          "c": "large",
+          "zr": true,
+          "t": true,
+          "doc": false
+        },
+        {
+          "d": "2025-08-28T06:24:35Z",
+          "pts": 9,
+          "c": "large",
+          "zr": true,
+          "t": false,
+          "doc": false
+        }
+      ],
+      "reviews": [],
+      "codeComments": [],
+      "issues": [],
+      "issueComments": [
+        "2025-09-01T05:37:08Z",
+        "2025-09-05T06:00:08Z"
+      ],
+      "projectFirsts": [
+        {
+          "d": "2025-08-28T05:30:24Z",
+          "title": "Ignix UI",
+          "firstMonthKey": "2025-08"
+        }
+      ]
+    },
     "bighneswar-mindfire": {
       "id": 248417800,
       "avatar_url": "https://avatars.githubusercontent.com/u/248417800?v=4",
       "html_url": "https://github.com/bighneswar-mindfire",
-      "lastActiveDays": 19,
+      "lastActiveDays": 20,
       "commits": [
         "2026-09-16T06:01:01Z",
         "2026-09-15T18:33:44Z",
@@ -25483,7 +25528,7 @@
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "lastActiveDays": 18,
+      "lastActiveDays": 19,
       "commits": [
         "2026-12-03T07:17:02Z",
         "2026-12-03T07:16:33Z",
@@ -30298,51 +30343,6 @@
         }
       ]
     },
-    "narayan-mindfire": {
-      "id": 194910262,
-      "avatar_url": "https://avatars.githubusercontent.com/u/194910262?v=4",
-      "html_url": "https://github.com/narayan-mindfire",
-      "lastActiveDays": null,
-      "commits": [
-        "2025-09-01T06:29:02Z",
-        "2025-09-01T05:58:25Z",
-        "2025-08-29T07:33:01Z",
-        "2025-08-29T07:29:31Z",
-        "2025-08-28T05:30:24Z"
-      ],
-      "prs": [
-        {
-          "d": "2025-09-01T11:31:22Z",
-          "pts": 9,
-          "c": "large",
-          "zr": true,
-          "t": true,
-          "doc": false
-        },
-        {
-          "d": "2025-08-28T06:24:35Z",
-          "pts": 9,
-          "c": "large",
-          "zr": true,
-          "t": false,
-          "doc": false
-        }
-      ],
-      "reviews": [],
-      "codeComments": [],
-      "issues": [],
-      "issueComments": [
-        "2025-09-01T05:37:08Z",
-        "2025-09-05T06:00:08Z"
-      ],
-      "projectFirsts": [
-        {
-          "d": "2025-08-28T05:30:24Z",
-          "title": "Ignix UI",
-          "firstMonthKey": "2025-08"
-        }
-      ]
-    },
     "thiga-mindfire": {
       "id": 258754198,
       "avatar_url": "https://avatars.githubusercontent.com/u/258754198?v=4",
@@ -31964,7 +31964,7 @@
       "id": 123211068,
       "avatar_url": "https://avatars.githubusercontent.com/u/123211068?v=4",
       "html_url": "https://github.com/vitornuness",
-      "lastActiveDays": 17,
+      "lastActiveDays": 18,
       "commits": [],
       "prs": [],
       "reviews": [],
