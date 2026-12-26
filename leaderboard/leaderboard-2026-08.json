@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:19:15.546Z",
+  "generated_at": "2026-12-26T06:00:59.277Z",
   "period": "monthly",
   "month_label": "August 2026",
   "month_key": "2026-08",
@@ -53,7 +53,7 @@
         "issue_comments": 22,
         "issue_comments_total": 22
       },
-      "lastActiveDays": 2
+      "lastActiveDays": 4
     },
     {
       "rank": 2,
@@ -103,7 +103,7 @@
         "issue_comments": 3,
         "issue_comments_total": 3
       },
-      "lastActiveDays": 1
+      "lastActiveDays": 2
     },
     {
       "rank": 3,
@@ -155,7 +155,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 29
+      "lastActiveDays": 31
     },
     {
       "rank": 4,
@@ -204,7 +204,7 @@
         "issue_comments": 7,
         "issue_comments_total": 7
       },
-      "lastActiveDays": 21
+      "lastActiveDays": 23
     },
     {
       "rank": 5,
@@ -550,7 +550,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 9
+      "lastActiveDays": 11
     },
     {
       "rank": 12,
@@ -795,7 +795,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 20
+      "lastActiveDays": 22
     },
     {
       "rank": 17,
@@ -893,7 +893,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 2
+      "lastActiveDays": 4
     }
   ]
 }
