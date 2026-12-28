@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T05:49:29.283Z",
+  "generated_at": "2026-12-28T06:16:59.885Z",
   "period": "monthly",
   "window_start": "2026-12-01T00:00:00.000Z",
-  "window_end": "2026-12-27T05:49:29.283Z",
+  "window_end": "2026-12-28T06:16:59.885Z",
   "month_label": "December 2026",
   "month_key": "2026-12",
   "total_contributors": 3,
@@ -54,7 +54,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 24
+      "lastActiveDays": 25
     },
     {
       "rank": 2,
@@ -103,7 +103,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 23
+      "lastActiveDays": 24
     },
     {
       "rank": 3,
@@ -152,7 +152,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 22
+      "lastActiveDays": 23
     }
   ]
 }
