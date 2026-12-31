@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:28:43.471Z",
+  "generated_at": "2026-12-31T06:30:23.355Z",
   "period": "monthly",
   "month_label": "August 2025",
   "month_key": "2025-08",
@@ -546,7 +546,7 @@
         "issue_comments": 0,
         "issue_comments_total": 0
       },
-      "lastActiveDays": 15
+      "lastActiveDays": 16
     },
     {
       "rank": 12,

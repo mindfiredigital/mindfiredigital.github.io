@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:28:43.718Z",
+  "generated_at": "2026-12-31T06:30:23.654Z",
   "scoring_weights": {
     "COMMIT": 2,
     "PR_REVIEW_GIVEN": 3,
@@ -4073,7 +4073,7 @@
       "id": 253181559,
       "avatar_url": "https://avatars.githubusercontent.com/u/253181559?v=4",
       "html_url": "https://github.com/sobhan-s",
-      "lastActiveDays": 8,
+      "lastActiveDays": 9,
       "commits": [
         "2026-05-25T13:03:36Z",
         "2026-05-22T15:11:16Z",
@@ -5386,7 +5386,7 @@
       "id": 253198538,
       "avatar_url": "https://avatars.githubusercontent.com/u/253198538?v=4",
       "html_url": "https://github.com/Rituparna158",
-      "lastActiveDays": 6,
+      "lastActiveDays": 7,
       "commits": [
         "2026-09-15T10:12:32Z",
         "2026-09-15T09:26:37Z",
@@ -14626,7 +14626,7 @@
       "id": 182347241,
       "avatar_url": "https://avatars.githubusercontent.com/u/182347241?v=4",
       "html_url": "https://github.com/anujmindfire",
-      "lastActiveDays": 8,
+      "lastActiveDays": 9,
       "commits": [
         "2026-08-14T11:26:01Z",
         "2026-08-14T11:06:39Z",
@@ -16533,7 +16533,7 @@
       "id": 80667930,
       "avatar_url": "https://avatars.githubusercontent.com/u/80667930?v=4",
       "html_url": "https://github.com/lakinmindfire",
-      "lastActiveDays": 15,
+      "lastActiveDays": 16,
       "commits": [
         "2024-01-25T08:25:05Z",
         "2023-10-19T17:51:38Z",
@@ -23462,7 +23462,7 @@
       "id": 248417800,
       "avatar_url": "https://avatars.githubusercontent.com/u/248417800?v=4",
       "html_url": "https://github.com/bighneswar-mindfire",
-      "lastActiveDays": 27,
+      "lastActiveDays": 28,
       "commits": [
         "2026-09-16T06:01:01Z",
         "2026-09-15T18:33:44Z",
@@ -25528,7 +25528,7 @@
       "id": 220164293,
       "avatar_url": "https://avatars.githubusercontent.com/u/220164293?v=4",
       "html_url": "https://github.com/uzerjamal-mfsi",
-      "lastActiveDays": 26,
+      "lastActiveDays": 27,
       "commits": [
         "2026-12-03T07:17:02Z",
         "2026-12-03T07:16:33Z",
@@ -31964,7 +31964,7 @@
       "id": 123211068,
       "avatar_url": "https://avatars.githubusercontent.com/u/123211068?v=4",
       "html_url": "https://github.com/vitornuness",
-      "lastActiveDays": 25,
+      "lastActiveDays": 26,
       "commits": [],
       "prs": [],
       "reviews": [],
